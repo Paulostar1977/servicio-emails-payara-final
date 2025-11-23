@@ -1,0 +1,5 @@
+cl\iplabank\servicio\email\EmailRequest.class
+cl\iplabank\servicio\email\EnviarCorreoSMTP.class
+cl\iplabank\servicio\email\ApplicationConfig.class
+cl\iplabank\servicio\email\EmailResource.class
+cl\iplabank\servicio\email\EnviarCorreoSMTP$1.class
